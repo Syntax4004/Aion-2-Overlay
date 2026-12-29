@@ -13,7 +13,7 @@
   <a href="https://layor.de/download.html">📥 Download</a> ·
   <a href="https://layor.de/features.html">📖 Features</a> ·
   <a href="https://layor.de/updates.html">📋 Changelog</a> ·
-  <a href="https://discord.gg/q4jk5Zkk8u">💬 Discord</a>
+  <a href="https://discord.gg/XZNnZeTbR">💬 Discord</a>
 </p>
 
 <p align="center">

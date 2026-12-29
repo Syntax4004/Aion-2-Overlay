@@ -53,12 +53,20 @@
 
 ---
 
+## 📋 Requirements
+
+- **Windows 10 / 11 (64-bit)**
+- **[Npcap](https://npcap.com/#download)** *(required for local packet capture / live game tracking)* — please install Npcap before starting the overlay.
+
+---
+
 ## 🚀 Getting Started
 
-1. Download the latest Windows release from **[layor.de/download.html](https://layor.de/download.html)**.
-2. Extract the ZIP archive into a folder on your PC.
-3. Launch **`Aion 2 Overlay.exe`** (no installation required).
-4. Choose your preferred language (`DE` / `EN`) in the sidebar and customize your overlay layout.
+1. Make sure **[Npcap](https://npcap.com/#download)** is installed on your PC.
+2. Download the latest Windows release from **[layor.de/download.html](https://layor.de/download.html)**.
+3. Extract the ZIP archive into a folder on your PC.
+4. Launch **`Aion 2 Overlay.exe`** (no installation required).
+5. Choose your preferred language (`DE` / `EN`) in the sidebar and customize your overlay layout.
 
 ---
 

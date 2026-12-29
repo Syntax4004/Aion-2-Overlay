@@ -76,4 +76,6 @@ Found a bug or have a feature request? Join our community on **[Discord](https:/
 
 ---
 
+![Downloads](https://img.shields.io/github/downloads/Syntax4004/Aion-2-Overlay/total?color=38bdf8&label=Downloads)
+
 <sub>Unofficial community project for Aion 2. Not affiliated with NCSOFT.</sub>

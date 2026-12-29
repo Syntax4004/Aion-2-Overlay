@@ -1,11 +1,24 @@
-# Layor — Aion 2 Overlay
+<p align="center">
+  <img src="https://layor.de/assets/logo.png" width="88" alt="Layor Logo" />
+</p>
 
-> Lightweight Windows overlay and companion dashboard for **Aion 2** — built to track DPS, loot drops, gathering returns, crafting goals, market prices, and weekly character progress in real time.
+<h1 align="center">Layor — Aion 2 Overlay</h1>
 
-🌐 **Website:** [layor.de](https://layor.de)  
-📥 **Download:** [layor.de/download.html](https://layor.de/download.html)  
-📋 **Changelog:** [layor.de/updates.html](https://layor.de/updates.html)  
-💬 **Discord:** [discord.gg/q4jk5Zkk8u](https://discord.gg/q4jk5Zkk8u)
+<p align="center">
+  Lightweight Windows overlay and companion dashboard for <strong>Aion 2</strong> — track DPS, loot drops, gathering returns, crafting goals, market prices, and weekly character progress in real time.
+</p>
+
+<p align="center">
+  <a href="https://layor.de">🌐 Website</a> ·
+  <a href="https://layor.de/download.html">📥 Download</a> ·
+  <a href="https://layor.de/features.html">📖 Features</a> ·
+  <a href="https://layor.de/updates.html">📋 Changelog</a> ·
+  <a href="https://discord.gg/q4jk5Zkk8u">💬 Discord</a>
+</p>
+
+<p align="center">
+  <img src="https://layor.de/assets/feature-overview.png" width="860" alt="Layor Overview" />
+</p>
 
 ---
 
@@ -17,6 +30,26 @@
 - **Weekly & Daily Progress** — Track Daeva Passes, charges, timers, and multi-character Odyle & Kinah requirements.
 - **Gathering Comparison & World Map** — Compare gathering node profitability with EU faction prices and view live world-map positions.
 - **Customizable Dashboard & Overlay** — Drag-and-drop cards, opacity & click-through lock, global hotkeys, DE/EN language switch, Windows autostart option, and automatic updates via `layor.de`.
+
+---
+
+## 📸 Screenshots
+
+| Live DPS Meter | Loot & Drop Tracking |
+| :---: | :---: |
+| <img src="https://layor.de/assets/feature-dps.png" width="410" alt="Live DPS Meter" /> | <img src="https://layor.de/assets/feature-loot.png" width="410" alt="Loot & Drop Tracking" /> |
+
+| Crafting Planner | Market Overview |
+| :---: | :---: |
+| <img src="https://layor.de/assets/feature-crafting.png" width="410" alt="Crafting Planner" /> | <img src="https://layor.de/assets/feature-market.png" width="410" alt="Market Overview" /> |
+
+| Weekly Progress | Live World Map |
+| :---: | :---: |
+| <img src="https://layor.de/assets/feature-weekly.png" width="410" alt="Weekly Progress" /> | <img src="https://layor.de/assets/feature-map.png" width="410" alt="Live World Map" /> |
+
+| Gathering Ranking | Overlay Editor |
+| :---: | :---: |
+| <img src="https://layor.de/assets/feature-ranking.png" width="410" alt="Gathering Ranking" /> | <img src="https://layor.de/assets/feature-editor.png" width="410" alt="Overlay Editor" /> |
 
 ---
 
